@@ -164,7 +164,7 @@ ADMIN_TOKEN=your_token
 
 **Nidhi Mahyavanshi**
 Full-Stack MERN Developer
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/NidhiMahyavanshi
 
 ---
 
