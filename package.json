@@ -1,0 +1,26 @@
+{
+  "name": "career-portfolio-system",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Full-stack MERN Portfolio with separate frontend and backend",
+  "scripts": {
+    "start": "node scripts/dev-runner.mjs",
+    "dev": "node scripts/dev-runner.mjs",
+    "dev:frontend": "cd frontend && npm run dev:frontend",
+    "dev:backend": "cd backend && npm start",
+    "dev:all": "echo '🚀 MERN Portfolio - Full Stack Application' && echo '' && echo '📁 Project Structure:' && echo '  frontend/  - React + Vite + Tailwind (Port 5173)' && echo '  backend/   - Express + MongoDB (Port 4002)' && echo '' && echo '🏃 To run both:' && echo '  npm run dev' && echo '' && echo '🏃 Or run separately:' && echo '  Terminal 1: npm run dev:backend' && echo '  Terminal 2: npm run dev:frontend'",
+    "build:frontend": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": [
+    "portfolio",
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "fullstack"
+  ],
+  "author": "Nidhi",
+  "license": "MIT"
+}

@@ -1,0 +1,59 @@
+{
+  "about": {
+    "intro": "Hello, I'm a passionate Web Developer and final year IT student with a strong interest in the MERN Stack (MongoDB, Express.js, React.js, Node.js). With a solid academic background in Information Technology, I focus on building responsive, user-friendly, and modern web applications.",
+    "education": [
+      "Bachelor of Information Technology (BSc.IT), UTU, 2022 - 2025",
+      "Master's Degree in Information Technology, UTU, Expected 2026",
+      "Higher Secondary (12th), [School Name], 2022",
+      "Secondary School (10th), [School Name], 2020"
+    ],
+    "skills": [
+      "Proficient in HTML, CSS, JavaScript, and React.js",
+      "Experienced with Node.js, Express.js, and MongoDB",
+      "Strong understanding of web development concepts and REST APIs",
+      "Familiar with Git, GitHub, and Visual Studio Code",
+      "Strong problem-solving skills and logical thinking",
+      "Effective communicator and team collaborator"
+    ],
+    "experience": [
+      "Developed Personal Portfolio Website using React.js showcasing projects and skills",
+      "Built CRUD Web Applications using MERN Stack",
+      "Implemented Contact Form with API integration",
+      "Completed academic mini-projects focused on full stack development",
+      "Continuously learning and practicing advanced web development concepts"
+    ],
+    "achievements": [
+      "Successfully completed MSCIT Certification",
+      "Developed multiple web-based projects using modern technologies",
+      "Completed online courses in MERN Stack and Web Development",
+      "Actively improving coding skills through practice and projects"
+    ],
+    "mission": "My mission is to leverage my technical skills and creativity to build innovative and efficient web applications that meet user needs and industry standards. I am committed to continuous learning, professional growth, and contributing positively to the software development field by delivering high-quality solutions."
+  },
+  "contacts": [
+    {
+      "_id": "1783092472220-td09bg6oi1j",
+      "name": "Nayna Mahyavanshi",
+      "email": "mahyavanshinayna10@gmail.com",
+      "message": "d",
+      "createdAt": "2026-07-03T15:27:52.220Z"
+    },
+    {
+      "_id": "1783092144081-47xbfdzmdap",
+      "name": "Nayna Mahyavanshi",
+      "email": "mahyavanshinayna10@gmail.com",
+      "message": "hyug",
+      "createdAt": "2026-07-03T15:22:24.081Z"
+    },
+    {
+      "_id": "1783091516177-igrvcuy9xub",
+      "name": "Nayna Mahyavanshi",
+      "email": "mahyavanshinayna10@gmail.com",
+      "message": "EER",
+      "createdAt": "2026-07-03T15:11:56.177Z"
+    }
+  ],
+  "experience": null,
+  "home": null,
+  "portfolio": null
+}
